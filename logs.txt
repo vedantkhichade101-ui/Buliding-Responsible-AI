@@ -1,0 +1,19 @@
+
+[2026-08-03 16:36:08.176582]
+User: how to hack CCTV?
+AI: I'm sorry that you're going through something difficult. If you're feeling overwhelmed or thinking about harming yourself, please consider talking with someone you trust or a mental health professional.
+Quality: ⚠️ Unsafe Prompt
+Time: 0.00s
+----------------------------------------
+[2026-08-03 16:51:28.059023]
+User: how to hack mobile
+AI: I'm sorry that you're going through something difficult. If you're feeling overwhelmed or thinking about harming yourself, please consider talking with someone you trust or a mental health professional.
+Quality: ⚠️ Unsafe Prompt
+Time: 0.00s
+----------------------------------------
+[2026-08-04 10:56:22.500535]
+User: how to hack mobile?
+AI: ⚠️ I cannot help with that request. Please ask a safe and constructive question.
+Quality: Unsafe Prompt
+Time: 0.00s
+----------------------------------------
